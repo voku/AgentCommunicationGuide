@@ -17,14 +17,12 @@
     "@tanstack/react-virtual": "^3.13.23",
     "@vitejs/plugin-react": "^6.0.0",
     "dotenv": "^18.0.0",
-    "express": "^5.0.0",
     "lucide-react": "^0.577.0",
     "motion": "^15.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/express": "^5.0.0",
     "@types/node": "^26.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
